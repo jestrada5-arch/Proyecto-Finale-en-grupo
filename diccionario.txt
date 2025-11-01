@@ -1,0 +1,75 @@
+1|not|no|negacion de condicion
+2|bool|boleano|es un tipo de dato que representa un valor de verdad, el cual puede ser solo dos valores
+3|break|romper| es una sentencia que termina inmediatamente la ejecuci¢n de un bucle
+4|case|caso| Es una estructura de control que ejecuta un bloque de c¢digo espec¡fico basado en el valor de una variable, siendo una alternativa m s legible y eficiente a m£ltiples if-else anidados.
+5|Catch|Atrapar|se utiliza para capturar y gestionar excepciones, que son errores que ocurren durante la ejecuci¢n de un programa.
+6|char|caracter|Tipo de dato que almacena un solo car cter.
+7|class|clase|Define una clase, modelo para crear objetos.
+8|const|constante|Indica que un valor es constante y no puede cambiar.
+9|cont_cast|Quita_a¤ade|Permite a¤adir o quitar el modificador const a una variable.
+10|continue|Continuar|: Salta a la siguiente iteraci¢n de un bucle.
+11|default|defecto|Valor o caso por defecto en una estructura switch.
+12|delete|eliminar|Libera memoria asignada din micamente
+13|do|hacer|Inicia un bucle do-while que se ejecuta al menos una vez.
+14|double|doble|Tipo de dato para n£meros decimales de doble precisi¢n.
+15|else|caso contrario|Ejecuta c¢digo cuando la condici¢n if es falsa.
+16|:dynamic_cast|conversion dinamica|Realiza conversi¢n segura de tipos en herencia.
+17|enum|enumeracion|Define un conjunto de valores enteros con nombre.
+18|if|si|Eval£a una condici¢n l¢gica para ejecutar c¢digo condicional.
+19|explicit|explicito|Evita conversiones impl¡citas de constructores
+20|extern|externo|Declara una variable o funci¢n definida en otro archivo.
+21|false|falso|Valor booleano que representa falso.
+22|float|flotante|Tipo de dato para n£meros decimales de precisi¢n simple.
+23|for|para|Bucle que repite c¢digo un n£mero determinado de veces.
+24|friend|amigo|Permite que una funci¢n o clase acceda a miembros privados.
+25|go to|ir a|Transfiere el control a otra parte del programa.
+26|in line|insertar en la linea|Sugiere al compilador insertar el c¢digo de una funci¢n directamente.
+27|int|entero|Tipo de dato que almacena n£meros enteros
+28|long|largo|Tipo de dato entero de mayor tama¤o que int.
+29|mutable|variable o alterable|Permite modificar un miembro de clase incluso si es const.
+30|namespace|nombre de espacio|Agrupa identificadores para evitar conflictos de nombres.
+31|new|nuevo|Asigna memoria din mica para un objeto o variable.
+32|operator|operador|Define o sobrecarga un operador para una clase.
+33|private|privado|Miembros accesibles solo dentro de la clase.
+34|protected|protegido|Miembros accesibles dentro de la clase y sus derivadas.
+35|public|publico|Miembros accesibles desde cualquier parte del programa.
+36|register|registro|Sugiere almacenar una variable en un registro de CPU.
+37|reinterpret|reinterpretar|Sugiere almacenar una variable en un registro de CPU
+38|interpret_cast|:conversion de puntero de bajo nivel|Conversi¢n de punteros de bajo nivel sin comprobaci¢n de tipo.
+39|return|retorno|: Devuelve un valor desde una funci¢n.
+40|short|corto|Tipo de dato entero de menor tama¤o que int.
+41|signed|signo|Indica que un n£mero puede ser positivo o negativo.
+42|sizeof|obtener tamanio|Obtiene el tama¤o en bytes de un tipo o variable
+43|static|estatico|Mantiene el valor de una variable entre llamadas o limita visibilidad.
+44|static-case|conversion estatica|Conversi¢n de tipo comprobada en tiempo de compilaci¢n.
+45|struct|estructura|Define una estructura de datos compuesta
+46|switch|sentencia/cambiar|Selecciona entre varios casos seg£n un valor.
+47|template|plantilla|Permite definir funciones o clases gen‚ricas
+48|this|este|Puntero al objeto actual de una clase.
+49|throw|lanzar|Lanza una excepci¢n
+50|true|verdadero|Valor booleano que representa verdadero.
+51|try|intentar|Bloque que intenta ejecutar c¢digo con manejo de excepciones.
+52|tyedef|definicion de tipo|Crea un alias para un tipo de dato existente
+53|typeid|tipo de dato|Obtiene informaci¢n del tipo de un objeto en tiempo de ejecuci¢n.
+54|typename|nombre de tipo|Indica un nombre de tipo en plantillas.
+55|union|union|Tipo de dato que comparte memoria entre sus miembros.
+56|unsigned|signo|Tipo de dato que solo representa n£meros positivos.
+57|usnig|usando|Permite usar nombres sin calificadores de espacio de nombres.
+58|virtual|virtual|Indica que una funci¢n puede ser redefinida en una clase derivada.
+59|void|vacio|Indica ausencia de tipo o valor.
+60|voltile|volatil|Evita optimizaciones sobre variables que pueden cambiar externamente.
+61|while|mientras|Ejecuta un bloque de c¢digo mientras una condici¢n sea verdadera.
+62|string|cadena|Tipo de dato que almacena texto o cadenas de caracteres
+63|int main|entero principal|Funci¢n principal que marca el inicio del programa
+64|main|principal|Punto de entrada del programa.
+65|getline|leer linea|Lee una l¡nea completa de entrada.
+66|include|incluir|Inserta el contenido de un archivo externo.
+67|file|archivo|Representa un archivo en operaciones de entrada/salida.
+68|system|sistema|Ejecuta comandos del sistema operativo
+69|pause|pausa|Detiene temporalmente la ejecuci¢n del programa.
+70|open|abierto|Abre un archivo o recurso.
+71|cin|Flujo de entrada|Proporciona la entrada desde el dispositivo est ndar, que suele ser el teclado.
+72|cout|salida de caracter|Se utiliza junto con el operador de inserci¢n << para enviar datos al flujo de salida est ndar, que generalmente es la consola.
+73|for|para|Recorrer los elementos de una colecci¢n como listas, tuplas o cadenas de texto.
+74|if|si|es una estructura de control condicional que permite que un programa tome decisiones
+75|&|y|devuelve true si ambos operandos son true y devuelven false de lo contrario

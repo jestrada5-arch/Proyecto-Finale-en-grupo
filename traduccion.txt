@@ -1,0 +1,18 @@
+#incluir <iostream>>
+usando nombre de espacio std;
+//EJEMPLO ARRAY
+principal(){
+//array= arreglo, coleccion o matriz
+//se utilizan para almacenar varios valores en una sola variable
+entero tam=0,suma=0,promedio=0; 
+entero notas[tam];
+caracter res;
+hacerllave_inicio
+tam++;
+cout<<"Ingrese Nota "<<tam<<":";
+cin>>notas[tam-1];
+cout<<"Desea Ingresar otra Nota (s/n): ";
+cin>>res;
+llave_finmientras(res=='s'||res=='S');
+para(entero i=0;i<tam;i++)llave_inicio
+suma+=notas[i];
